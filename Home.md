@@ -134,15 +134,3 @@ We welcome contributions to the `CoconutLorikeet/bin` repository\! If you have a
 This project is licensed under the [MIT License](LICENSE.md).
 
 -----
-
-### How to Implement This Wiki on GitHub:
-
-1.  **Go to your repository:** `https://github.com/CoconutLorikeet/bin`
-2.  **Click on the "Wiki" tab.** If it's your first time, you'll see a button to "Create the first page."
-3.  **Name the first page `Home`** (this is usually the default, but double-check).
-4.  **Copy and paste the content above into the wiki editor.**
-5.  **Save the page.**
-6.  **Create new pages** for `Getting Started`, `Scripts Overview`, `Detailed Script Documentation`, `Contributing`, and `License` by clicking "New Page" on the wiki sidebar and copying the relevant sections.
-7.  **Link between pages:** GitHub's wiki uses standard Markdown links. For example, to link to the "Getting Started" page, you'd use `[[Getting Started]]`. I've used this for the "Scripts Overview" section.
-
-This detailed wiki structure should provide a solid foundation for documenting your useful scripts\! Let me know if you'd like to expand on any specific section.
